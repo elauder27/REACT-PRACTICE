@@ -1,19 +1,20 @@
-import "./App.css";
+import "./App.scss";
 import React from "react";
-import Footer from "./footer.js";
-import Header from "./header.js";
+import { Routes, Route } from "react-router-dom";
+import Layout from "./components/Layout";
+import Home from "./components/Home";
 
 /* //mordern react uses function components instead of class components. */
 function App() {
   /*   //returns jsx(javascript and xml) */
   return (
-    <div className="App">
-      <Header />
-      <Footer />
-
-      {/* /*jsx renders data as text. //it dosent render objects snd booleans. it
-        renders null and undefined as empty string. */}
-    </div>
+    <>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+        </Route>
+      </Routes>
+    </>
   );
 }
 

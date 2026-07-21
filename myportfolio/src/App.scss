@@ -1,0 +1,38 @@
+$primary-color: #191d2b;
+/* :root{
+  --primary-color:#191d2b ;
+  --secondary-color:#027448;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-grey0: #f8f9fa;
+  --color-grey1: #f1f3f5;
+  --color-grey2: #e9ecef;
+  --color-grey3: #dee2e6;
+  --color-grey4: #ced4da;
+  --color-grey5: #adb5bd;
+  --color-grey6: #868e96;
+  --br-sm: 0.2rem;
+} */
+
+@import "animate.css";
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url("./assets/fonts/helvetica-neu.ttf") format("ttf");
+}
+
+@font-face {
+  font-family: "La Belle Aurore";
+  src: url("./assets/fonts/LaBelleAurore.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "CoolveticaRg-Regular";
+  src: url("./assets/fonts/CoolveticaRg-Regular.woff2") format("woff2");
+}
+
+input, 
+textarea{
+  font-family:Helvetica Neue;
+}
+
